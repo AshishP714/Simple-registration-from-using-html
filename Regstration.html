@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration</title>
+</head>
+<body>
+    <center>
+    <form action="Login.html" method="get"><br>
+    <hr>
+    <h1>Employee Registration</h1>
+    <hr>
+    <br>
+    <label>Name : </label> 
+    <input type="text" placeholder="Name" value="name">
+    <br><br>
+    <label>Email : </label>
+    <input type="email" placeholder="Email" name="email" value="email">
+    <br><br>
+    <label>Phone no : </label>
+    <input type="tel" placeholder="Phone" value="Phone">
+    <br><br>
+    <label>Birth Date : </label>
+    <input type="date" placeholder="Birth date" value="dob">
+    <br><br>
+    <label>Gender : </label>
+    <input type="radio" name="gender" value="male"/>Male
+    <input type="radio" name="gender" value="female"/>Female
+    <br><br>
+    <label>Aadhar card : </label>
+    <input type="number" placeholder="Aadhaar number" minlength="12" maxlength="12" value="Aadhar">
+    <br><br>
+    <label>univarcity : </label>
+    <input type="text" placeholder="univarcity" value="univarcity">
+    <br><br>
+    <label for="Qualification">Qualification : </label>
+    <select name="Qualification" id="Qualification">
+    <option value="B.tech">B.tech</option>
+    <option value="M.tech">M.tech</option>
+    <option value="Bsc CS">Bsc CS</option>
+    <option value="MCA">MCA</option>
+    <option value="BCA">BCA</option>
+    <option value="B.E">B.E</option>
+    </select>
+    <br><br>
+    <label>CGPA : </label>
+    <input type="number" placeholder="CGPA" min="1" max="10" value="cgpa">
+    <br><br> 
+    <label>Address : </label>
+    <input type="text" placeholder="Address" value="Address">
+    <br><br>
+    <label>Experience : </label>
+    <input type="number" placeholder="Experience" min="0" max="15"  value="Experience">
+    <br><br>
+    <label>Current salary : </label>
+    <input type="number" placeholder="salary" value="c_salary">
+    <br><br>
+    <label>Expected salary : </label>
+    <input type="number" placeholder="Expected salary" value="e_salary">
+    <br><br>
+    <label>Marital status : </label>
+    <input type="radio" name="Marital" value="married"/>Married
+    <input type="radio" name="Marital" value="unmarried"/>Unmarried
+    <br><br>
+    <label>CV or Resume : </label>
+    <input type="file" accept=".pdf,.doc">
+    <br><br>
+    <label for="Password">Set Password</label>
+    <input type="password" name="password">
+    <br><br>
+    <button type="submit">Submit</button>
+</form>
+</center>
+</body>
+</html>
